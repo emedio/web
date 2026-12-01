@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Luis Orta
+title: Luis F. Orta-Parra
 
 # Full Name (for SEO)
 first_name: Luis Fernando
@@ -16,6 +16,8 @@ role: PhD Student
 
 interests:
   - Enzymatic reaction mechanisms
+  - GTP Hydrolysis by Ras GTPases
+  - Machine Learning Interatomic Potentials
 
 education:
   courses:
