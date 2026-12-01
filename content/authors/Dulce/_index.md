@@ -1,10 +1,10 @@
 ---
 # Display name
-title: Dulce Trejo
+title: Dulce María Trejo Zamora
 
 # Full Name (for SEO)
-first_name: Dulce
-last_name: Trejo
+first_name: Dulce María
+last_name: Trejo Zamora
 
 # Role/position
 role: Visitor
