@@ -22,10 +22,10 @@ interests:
 education:
   courses:
     - course: PhD student in Theoretical Physical Chemistry
-      institution: LASS-CNRS
+      institution: LAAS-CNRS
       year: present
     - course: M.Sc. in Theoretical Chemistry and Computational Modeling
-      institution: Universidad de Valencia
+      institution: Université de Toulouse (France)
       year: 2025
     - course: B.Sc in Chemistry
       institution: Universidad de Carabobo, Venezuela
