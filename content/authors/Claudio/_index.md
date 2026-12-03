@@ -7,7 +7,7 @@ first_name: Claudio
 last_name: 
 
 # Role/position
-role: Spiritiual Guide
+role: MVP
 
 # # Organizations/Affiliations
 # organizations:
@@ -16,9 +16,6 @@ role: Spiritiual Guide
 
 interests:
   - Tokens
-
-haters:
-  - Dulce
 
 
 # Social/Academic Networking
