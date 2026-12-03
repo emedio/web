@@ -19,6 +19,9 @@ social:
   - icon: twitter
     icon_pack: fab
     link: https://x.com/_GM_Adrian
+  - icon: google-scholar
+    icon_pack: ai
+    link: https://scholar.google.com/citations?user=gfCl9EUAAAAJ&hl
 superuser: false
 user_groups:
   - Students
