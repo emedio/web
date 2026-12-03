@@ -13,6 +13,7 @@ sections:
       user_groups:
           - Members
           - Students
+          - Special members
           - Visitors
           - Former members
       sort_by: Params.weight
