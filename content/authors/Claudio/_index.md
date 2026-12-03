@@ -17,8 +17,8 @@ role: Spiritiual Guide
 interests:
   - Tokens
 
-education:
-  courses:
+haters:
+  - Dulce
 
 
 # Social/Academic Networking
