@@ -16,6 +16,7 @@ role: MVP
 
 interests:
   - Tokens
+  - Your precious data
 
 
 # Social/Academic Networking
